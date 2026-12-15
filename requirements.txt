@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+ipykernel
+torch
+transformers
+openai
+emissor @ git+https://github.com/leolani/emissor@ref_scenarios
